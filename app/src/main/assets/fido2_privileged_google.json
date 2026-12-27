@@ -427,11 +427,11 @@
         "signatures": [
           {
             "build": "release",
-            "cert_fingerprint_sha256": "C8:A2:E9:BC:CF:59:7C:2F:B6:DC:66:BE:E2:93:FC:13:F2:FC:47:EC:77:BC:6B:2B:0D:52:C1:1F:51:19:2A:B8"
+            "cert_fingerprint_sha256": "34:DF:0E:7A:9F:1C:F1:89:2E:45:C0:56:B4:97:3C:D8:1C:CF:14:8A:40:50:D1:1A:EA:4A:C5:A6:5F:90:0A:42"
           },
           {
-            "build": "release",
-            "cert_fingerprint_sha256": "34:DF:0E:7A:9F:1C:F1:89:2E:45:C0:56:B4:97:3C:D8:1C:CF:14:8A:40:50:D1:1A:EA:4A:C5:A6:5F:90:0A:42"
+            "build": "userdebug",
+            "cert_fingerprint_sha256": "C8:A2:E9:BC:CF:59:7C:2F:B6:DC:66:BE:E2:93:FC:13:F2:FC:47:EC:77:BC:6B:2B:0D:52:C1:1F:51:19:2A:B8"
           }
         ]
       }
@@ -443,11 +443,11 @@
         "signatures": [
           {
             "build": "release",
-            "cert_fingerprint_sha256": "C8:A2:E9:BC:CF:59:7C:2F:B6:DC:66:BE:E2:93:FC:13:F2:FC:47:EC:77:BC:6B:2B:0D:52:C1:1F:51:19:2A:B8"
+            "cert_fingerprint_sha256": "34:DF:0E:7A:9F:1C:F1:89:2E:45:C0:56:B4:97:3C:D8:1C:CF:14:8A:40:50:D1:1A:EA:4A:C5:A6:5F:90:0A:42"
           },
           {
-            "build": "release",
-            "cert_fingerprint_sha256": "34:DF:0E:7A:9F:1C:F1:89:2E:45:C0:56:B4:97:3C:D8:1C:CF:14:8A:40:50:D1:1A:EA:4A:C5:A6:5F:90:0A:42"
+            "build": "userdebug",
+            "cert_fingerprint_sha256": "C8:A2:E9:BC:CF:59:7C:2F:B6:DC:66:BE:E2:93:FC:13:F2:FC:47:EC:77:BC:6B:2B:0D:52:C1:1F:51:19:2A:B8"
           }
         ]
       }
@@ -936,6 +936,154 @@
           {
             "build": "release",
             "cert_fingerprint_sha256": "F5:21:95:30:FC:8F:87:99:3B:3C:F5:0E:83:8A:96:75:AB:3B:2D:C5:79:A2:A8:52:0D:99:87:2A:26:B1:5C:5F"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "io.github.jqssun.helium",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "09:55:40:49:4D:53:F4:8C:A0:51:BC:86:C3:92:C4:6E:DB:29:72:5D:A5:59:2B:D8:AF:3C:3D:02:7B:31:66:BB"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.norton.neo",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "C5:2A:34:DE:F8:1E:DE:D5:3D:48:AD:D3:75:6C:73:24:A8:5B:42:04:D5:65:A7:22:0F:08:38:E3:07:6D:03:4B"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.netskope.browser",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "B8:BB:F5:9C:BD:84:EB:21:7B:F4:3D:1C:50:E8:5C:53:43:E7:93:69:03:93:90:06:9D:C0:0B:A8:A8:8F:BA:DE"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "org.barebrowser",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "AE:2A:0E:7F:B7:A1:32:EC:51:7D:26:A8:E7:C8:3D:27:5E:83:74:7B:0A:77:7D:4A:42:22:5B:1D:34:32:71:A0"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.microsoft.rdc.androidx",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "80:24:77:23:8A:21:58:84:68:43:AF:80:D7:FC:82:3D:36:6C:AA:3D:0F:26:F9:6D:A4:F8:E2:2E:85:F1:D2:F5"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.aloha.browser",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "12:36:88:A4:7F:71:83:91:65:FF:60:44:CD:3B:E2:16:8D:1F:A4:CD:28:3C:80:37:61:2C:0B:0A:20:46:77:01"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.alohamobile.browser",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "12:36:88:A4:7F:71:83:91:65:FF:60:44:CD:3B:E2:16:8D:1F:A4:CD:28:3C:80:37:61:2C:0B:0A:20:46:77:01"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.browser.red",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "76:B4:5A:BA:51:25:47:28:A4:78:5B:30:FB:90:B1:FF:A9:02:F8:D1:AA:A9:DC:67:91:8E:33:D4:21:C0:D5:CF"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.keepbrowser",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "45:EB:E2:61:74:53:F5:56:36:9E:EC:39:BD:38:64:AC:C0:7A:0B:A7:39:5A:21:16:1F:02:1E:A8:A9:13:3D:F1"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.cloudmosa.puffinSecureBrowser",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "AA:FE:32:67:2A:42:C0:65:16:06:40:A0:90:DE:41:A5:98:8E:CC:DD:0D:BE:B2:5C:6D:D0:D3:01:A6:FD:27:F0"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.ddu.browser.oversea",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "C7:47:D6:7E:BA:B1:1A:94:E5:9A:DB:AA:1D:A6:33:D0:5D:79:A9:C4:1E:D7:F4:75:94:59:4D:BB:7F:AC:73:69"
+          }
+        ]
+      }
+    },
+    {
+      "type": "android",
+      "info": {
+        "package_name": "com.aeriumbrowser.android",
+        "signatures": [
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "BD:ED:28:12:DF:1D:31:54:C0:1A:E7:13:89:D4:52:D9:21:00:02:00:D4:66:C1:90:4D:9A:DF:A8:45:68:5D:D4"
+          },
+          {
+            "build": "release",
+            "cert_fingerprint_sha256": "FC:20:0D:57:1C:59:12:E3:8D:02:A2:CB:82:21:F3:2C:F4:79:34:20:2E:61:2D:CA:76:B5:1E:07:3C:FB:27:4B"
           }
         ]
       }
